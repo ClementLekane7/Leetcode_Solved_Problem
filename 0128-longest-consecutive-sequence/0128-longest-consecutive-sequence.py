@@ -12,4 +12,6 @@ class Solution:
                     next_number += 1
                 if (length >=  max_length) :
                     max_length = length
+            if (max_length >= (len(nums) / 2)):
+                break
         return max_length
